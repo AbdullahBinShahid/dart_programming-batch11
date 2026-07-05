@@ -9,6 +9,7 @@ List Students = ["ahmed","ali","ayesha"];
 print(Students[0]);
 print(Students.first);
 print(Students.last);
+print("hello word");
 print(Students.elementAt(1));
 print(Students.length);
 Students.add(12); 
